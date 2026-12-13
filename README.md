@@ -1,4 +1,69 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
+## AIM: 
+
+To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
+
+## REQUIREMENTS: 
+1. Autodesk fusion 360
+2. Windows 10
+3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+
+## COMMANDS USED:
+### Align: 
+The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
+The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
+Just select a few elements and the Align tool will sort them for you.
+
+### Derive:
+Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
+The inserted elements update with changes to the original design
+
+### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
+Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+
+## PROCEDURE:
+Step 1 – Create a new design
+1. Open Autodesk Fusion 360.
+2. Click File → New Design.
+3. Save your project as Mechanical Linkage Assembly.
+4. Change the workspace to Design.
+5. Select Solid.
+6. Set units to Millimeters (mm).
+Important: Create each mechanical part as a separate Component using Create → New Component.
+Step 2 – Create the yellow base plate
+1. Click Create Sketch.
+2. Select the XY plane.
+3. Choose Polygon → Circumscribed Polygon or use the Line tool.
+4. Draw a base plate approximately 100 mm × 65 mm.
+5. Use the Line tool to create the required polygon shape.
+6. Click Finish Sketch.
+7. Select Extrude (E).
+8. Enter a thickness of 5 mm.
+9. Click OK.
+10. Use Create → Hole to make mounting holes.
+This creates the yellow bottom plate.
+Step 3 – Create the two circular gears
+1. Create a new component called Gear 1.
+2. Select the top face of the base plate.
+3. Click Create Sketch.
+4. Draw a circle with a diameter of 30 mm.
+5. Finish Sketch.
+6. Extrude it by 8 mm.
+7. Create another component called Gear 2.
+8. Repeat the process with a 30 mm circle.
+9. Position the two gears close to each other.
+For actual working gear teeth, use the Fusion 360 Spur Gear add-in if available, instead of plain circles.
+Step 4 – Create the blue connecting arms
+1. Create a new component called Connecting Arm 1.
+2. Select the XY plane.
+3. Click Create Sketch.
+4. Draw a long rectangular arm.
+5. Suggested dimensions:
+   - Length: 85 mm
+   - Width: 12 mm
+   - Thickness: 5 mm
+
 6. Draw circles at both ends for bolt holes.
 7. Finish Sketch.
 8. Press E (Extrude).
